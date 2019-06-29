@@ -1,9 +1,5 @@
-
-make\_forest\_plot
+Different limits and ticks on each plot with make_forest_ploy
 ==================
-
-Different limits and ticks on each plot
----------------------------------------
 
 The `make_forest_plot` function makes use ggplot facets to place forest plots side-by-side. Facets cannot easily have different scales (or limits or ticks) applied, so it's not directly possible to have different limits and ticks on each forest plot.
 
