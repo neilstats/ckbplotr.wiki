@@ -1,6 +1,6 @@
-The `make_forest_plot` function makes use ggplot facets to place forest plots side-by-side. Facets cannot easily have different scales (or limits or ticks) applied, so it's not directly possible to have different limits and ticks on each forest plot.
+The `make_forest_plot` function uses ggplot facets to place forest plots side-by-side. Facets cannot easily have different scales (or limits or ticks) applied, so it's not directly possible to have different limits and ticks on each forest plot.
 
-However, one approach to work around this is to use `make_forest_plots` for each plots you need, remove the labels from all but the first, then arrange them side-by-side. The `gridExtra` package can be used for this last step.
+However, one approach to work around this is to use `make_forest_plots` for each plot you need, remove the labels from all but the first, then arrange them side-by-side. The `gridExtra` package can be used for this last step.
 
 Step 1: Use `make_forest_plots` for each plot.
 
